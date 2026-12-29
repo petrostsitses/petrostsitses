@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Petros
+
+I'm a junior Java developer from Ioannina, Greece. I started programming in 2025, after working in sales, cafés and bars.
+
+**Now:** starting a small Spring Boot backend that tells real estate agents if a number has already been called and if the owner said no.
+
+**Working with:** Java, SQL, MySQL, PostgreSQL, Git
+
+**Find me on:** [LinkedIn](https://www.linkedin.com/in/petros-tsitses)
 
 <!--
 **petrostsitses/petrostsitses** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
